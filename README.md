@@ -1,8 +1,33 @@
 # StudyHub CTU
 
-StudyHub CTU là website diễn đàn học tập và chia sẻ tài liệu dành cho sinh viên Đại học Cần Thơ, tích hợp trợ lý AI để tóm tắt học liệu, hỏi đáp và tạo câu hỏi trắc nghiệm ôn tập.
+StudyHub CTU là diễn đàn học tập và kho tài liệu dành cho sinh viên Đại học Cần Thơ. Sinh viên có thể tải học liệu lên, nhờ trợ lý AI tóm tắt, đặt câu hỏi và tạo bài trắc nghiệm để ôn tập.
 
-Dự án được thực hiện trong khuôn khổ luận văn tốt nghiệp ngành Công nghệ thông tin tại Đại học Cần Thơ.
+**Luận văn tốt nghiệp ngành Công nghệ thông tin · Đại học Cần Thơ · 09/2026 – 12/2026**
+
+## Giao diện
+
+![Bảng tin StudyHub CTU với các chủ đề học tập, bài đăng và bộ lọc](screenshots/feed.png)
+
+### Từ tài liệu đến bài trắc nghiệm
+
+| 1. Chọn số câu hỏi | 2. Làm bài | 3. Xem điểm và giải thích |
+| :---: | :---: | :---: |
+| ![Thiết lập bài luyện tập](screenshots/quiz-setup.png) | ![Chọn đáp án](screenshots/quiz.png) | ![Đối chiếu đáp án sau khi nộp bài](screenshots/results.png) |
+
+<details>
+<summary>Xem thêm 8 màn hình · Diễn đàn, tài liệu, trợ lý AI, bản đồ và quản trị</summary>
+
+| Đặt câu hỏi | Chia sẻ tài liệu |
+| :---: | :---: |
+| ![Soạn câu hỏi](screenshots/question.png) | ![Đăng tài liệu lên diễn đàn](screenshots/share.png) |
+| **Tìm tài liệu theo học phần** | **Xem trước tài liệu** |
+| ![Tìm kiếm trong kho tài liệu](screenshots/library.png) | ![Xem trước PDF](screenshots/preview.png) |
+| **Tóm tắt học liệu** | **Hỏi đáp với AI** |
+| ![Nội dung tóm tắt](screenshots/summary.png) | ![Trò chuyện với trợ lý](screenshots/chat.png) |
+| **Bản đồ Khu II** | **Tổng quan quản trị** |
+| ![Bản đồ khuôn viên trường](screenshots/map.png) | ![Thống kê hoạt động của hệ thống](screenshots/admin.png) |
+
+</details>
 
 ## Tính năng chính
 
@@ -26,15 +51,13 @@ Dự án được thực hiện trong khuôn khổ luận văn tốt nghiệp ng
 
 ## Cấu trúc dự án
 
-```text
-├── frontend/          # Giao diện người dùng và trang quản trị
-│   └── src/
-├── backend/           # REST API và xử lý nghiệp vụ
-│   ├── src/           # Routes, controllers, services và models
-│   ├── index.js       # Khởi động API
-│   └── createAdmin.js # Tạo hoặc cập nhật tài khoản quản trị
-└── README.md
-```
+| Đường dẫn | Nội dung |
+| --- | --- |
+| `frontend/src/` | Giao diện người dùng và trang quản trị |
+| `backend/src/` | Routes, controllers, services và models |
+| `backend/index.js` | Khởi động API |
+| `backend/createAdmin.js` | Tạo hoặc cập nhật tài khoản quản trị |
+| `screenshots/` | Ảnh giao diện trong README |
 
 ## Cài đặt và chạy trên máy cá nhân
 
@@ -42,7 +65,7 @@ Chuẩn bị Node.js 24 LTS, npm và một cơ sở dữ liệu MongoDB cục b�
 
 ### 1. Cấu hình backend
 
-Tạo file `backend/.env` và điền các giá trị phù hợp.
+Tạo tệp `backend/.env` và điền các giá trị phù hợp. Giữ các tệp `.env` trên máy cá nhân và loại chúng khỏi Git.
 
 ```dotenv
 PORT=5000
@@ -70,11 +93,11 @@ npm install
 npm run dev
 ```
 
-Có thể kiểm tra API tại <http://localhost:5000/api/health>.
+Kiểm tra API tại <http://localhost:5000/api/health>.
 
 ### 2. Cấu hình frontend
 
-Tạo file `frontend/.env`.
+Tạo tệp `frontend/.env`.
 
 ```dotenv
 VITE_BACKEND_URL=http://localhost:5000
@@ -115,4 +138,4 @@ Kết quả được lưu trong `frontend/dist/`.
 
 ## Tác giả
 
-**Nguyễn Hoàng Vinh** — Ngành Công nghệ thông tin, Đại học Cần Thơ.
+[Nguyễn Hoàng Vinh](https://github.com/nhv016) · Ngành Công nghệ thông tin, Đại học Cần Thơ
